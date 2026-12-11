@@ -1,0 +1,116 @@
+{
+  "summary": {
+    "rubric": "campus-judge-v2",
+    "judged_at": "2026-12-10T07:41:26.200180+00:00",
+    "compared_to": "campus-judge-v1",
+    "corpus_run": "2026-12-10T07:38:39.109915+00:00",
+    "model": "qwen2.5:1.5b",
+    "cases": 5,
+    "elapsed_ms": 60456.393,
+    "replayed_judge": {
+      "correct": {
+        "n": 5,
+        "mean": 1
+      },
+      "supported": {
+        "n": 5,
+        "mean": 1
+      },
+      "unsupported_claims": {
+        "n": 5,
+        "mean": 0
+      }
+    },
+    "original_judge_on_same_cases": {
+      "correct": {
+        "n": 5,
+        "mean": 1
+      },
+      "supported": {
+        "n": 5,
+        "mean": 0
+      },
+      "unsupported_claims": {
+        "n": 5,
+        "mean": 1
+      }
+    }
+  },
+  "cases": [
+    {
+      "case_id": "credit-normal",
+      "configuration": "minilm-recursive-rerank-k5",
+      "original": {
+        "correct": true,
+        "supported": false,
+        "unsupported_claims": 1
+      },
+      "review": {
+        "correct": true,
+        "supported": true,
+        "unsupported_claims": 0
+      },
+      "error": null
+    },
+    {
+      "case_id": "targy-felvetel",
+      "configuration": "minilm-recursive-rerank-k5",
+      "original": {
+        "correct": true,
+        "supported": false,
+        "unsupported_claims": 1
+      },
+      "review": {
+        "correct": true,
+        "supported": true,
+        "unsupported_claims": 0
+      },
+      "error": null
+    },
+    {
+      "case_id": "oral-minimum",
+      "configuration": "minilm-recursive-rerank-k5",
+      "original": {
+        "correct": true,
+        "supported": false,
+        "unsupported_claims": 1
+      },
+      "review": {
+        "correct": true,
+        "supported": true,
+        "unsupported_claims": 0
+      },
+      "error": null
+    },
+    {
+      "case_id": "cs210-prereq",
+      "configuration": "minilm-recursive-rerank-k5",
+      "original": {
+        "correct": true,
+        "supported": false,
+        "unsupported_claims": 1
+      },
+      "review": {
+        "correct": true,
+        "supported": true,
+        "unsupported_claims": 0
+      },
+      "error": null
+    },
+    {
+      "case_id": "combine-rules",
+      "configuration": "minilm-recursive-rerank-k5",
+      "original": {
+        "correct": true,
+        "supported": false,
+        "unsupported_claims": 1
+      },
+      "review": {
+        "correct": true,
+        "supported": true,
+        "unsupported_claims": 0
+      },
+      "error": null
+    }
+  ]
+}

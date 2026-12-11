@@ -1,0 +1,14 @@
+# Könyvtári kölcsönzés
+A könyvtári kölcsönzés időtartama 28 nap. Egyszerre legfeljebb 10 könyv kölcsönözhető. A kölcsönzés egyszer hosszabbítható meg, ha nincs előjegyzés.
+
+# Adatbázis-hozzáférés
+Az egyetemi adatbázisok távolról az intézményi VPN-en keresztül érhetők el. A belépéshez egyetemi felhasználói fiók szükséges.
+
+# Kollégiumi jelentkezés
+Az őszi kollégiumi jelentkezés határideje augusztus 12. A kérelmet a Hallgatói Portál Lakhatás menüpontjában kell benyújtani.
+
+# Mentorálás
+Az elsőéves hallgatók számára a mentorprogram ingyenes. A csoportos találkozók kéthetente vannak.
+
+# Hallgatói tanácsadás
+A tanácsadó szolgálat időpontjai a Hallgatói Központban foglalhatók. Előzetes bejelentkezés szükséges.

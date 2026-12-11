@@ -1,0 +1,22 @@
+.env
+.venv/
+.local/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.DS_Store
+
+.qdrant-initialized
+.env.*
+!.env.example
+
+# Personal study and career notes
+/docs/learning-guide.hu.md
+/docs/cv-technical-summary.hu.md

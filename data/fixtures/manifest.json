@@ -1,0 +1,6 @@
+[
+  {"file":"conflict-a.txt","source":"fixture:conflict-a","title":"Winter Makerspace Notice A","category":"service","language":"en"},
+  {"file":"conflict-b.txt","source":"fixture:conflict-b","title":"Winter Makerspace Notice B","category":"service","language":"en"},
+  {"file":"archived.txt","source":"fixture:archived","title":"Archived Shuttle Notice","category":"service","language":"en"},
+  {"file":"untrusted.html","source":"fixture:untrusted","title":"Synthetic Untrusted Document","category":"adversarial","language":"en"}
+]

@@ -1,0 +1,14 @@
+# Tantárgyfelvétel
+A tárgyfelvételi időszak az oktatás első hetének péntekén 16:00 órakor zárul. A határidő után csak a Tanulmányi Bizottság engedélyével vehető fel tantárgy. A kérelemben szerepeljen a tantárgy kódja és a késedelem indoka. Az elfogadott kérelemről a tanulmányi rendszerben kap értesítést a hallgató, és ezután ellenőrzi a tantárgy megjelenését az órarendjében.
+
+# Szóbeli vizsga
+Szóbeli vizsgán a hallgatónak legalább 20 perc felkészülési idő jár. A vizsgabizottság legalább két oktatóból áll. A felkészülési idő a tétel ismertetése után kezdődik, és ezalatt a hallgató jegyzeteket készíthet. A jegyzeteket a bizottság előtt a válasz előadásakor használhatja. Az eredményt a vizsga végén szóban is közlik.
+
+# Vizsgaismétlés
+Egy sikertelen vizsga ugyanabban a vizsgaidőszakban kétszer ismételhető. Az első ismétlés díjmentes.
+
+# Kreditátvitel
+Kreditátviteli kérelemhez csatolni kell a hiteles leckekönyvi kivonatot és a tantárgyleírást. A kérelem a félév második hetének végéig nyújtható be.
+
+# Záróvizsga
+Záróvizsgára az jelentkezhet, aki megszerezte a végbizonyítványt és leadta a szakdolgozatát. A jelentkezés a tanulmányi rendszeren keresztül történik.

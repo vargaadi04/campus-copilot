@@ -1,0 +1,11 @@
+[
+  {"file":"academic-en.txt","source":"sample:academic-en","title":"Academic Regulations (English)","category":"regulation","language":"en"},
+  {"file":"academic-hu.txt","source":"sample:academic-hu","title":"Tanulmányi szabályzat","category":"regulation","language":"hu"},
+  {"file":"courses.html","source":"sample:courses","title":"Computing Course Catalog","category":"course","language":"en"},
+  {"file":"services-hu.txt","source":"sample:services-hu","title":"Hallgatói szolgáltatások","category":"service","language":"hu"},
+  {"file":"fees-en.txt","source":"sample:fees-en","title":"Student Fees","category":"finance","language":"en"},
+  {"file":"calendar-hu.html","source":"sample:calendar-hu","title":"Tanévi naptár 2026/27","category":"calendar","language":"hu"},
+  {"file":"access-en.txt","source":"sample:access-en","title":"Accessibility and Study Spaces","category":"service","language":"en"},
+  {"file":"exchange-en.txt","source":"sample:exchange-en","title":"Exchange Programme Guide","category":"exchange","language":"en"},
+  {"file":"lab-hu.txt","source":"sample:lab-hu","title":"Laboratóriumi kézikönyv","category":"lab","language":"hu"}
+]

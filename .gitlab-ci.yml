@@ -1,0 +1,87 @@
+stages: [prepare, quality, test, security, container, ai]
+
+default:
+  image: python:3.13-slim-bookworm
+  before_script:
+    - python -m pip install uv==0.13.13
+    - uv sync --locked --all-extras
+
+variables:
+  GRADIO_ANALYTICS_ENABLED: "false"
+  RAGAS_DO_NOT_TRACK: "true"
+  HF_HUB_DISABLE_TELEMETRY: "1"
+
+dependency-lock:
+  stage: prepare
+  script:
+    - uv lock --check
+    - uv pip check
+
+lint:
+  stage: quality
+  script: ["uv run --locked ruff check ."]
+
+format:
+  stage: quality
+  script: ["uv run --locked ruff format --check ."]
+
+types:
+  stage: quality
+  script: ["uv run --locked mypy src frontend migrations benchmarks scripts"]
+
+unit-and-ai-contracts:
+  stage: test
+  script:
+    - uv run --locked pytest -m "not integration and not real_model"
+
+integration-and-security:
+  stage: test
+  services:
+    - name: postgres:18.7-bookworm
+      alias: postgres
+    - name: redis:8.2.13-alpine
+      alias: redis
+    - name: qdrant/qdrant:v1.20.3
+      alias: qdrant
+  variables:
+    FF_NETWORK_PER_BUILD: "true"
+    POSTGRES_HOST_AUTH_METHOD: trust
+    POSTGRES_USER: campus
+    POSTGRES_DB: campus_test
+    CAMPUS_DB_URL: postgresql+psycopg://campus@postgres:5432/campus
+    CAMPUS_TEST_DB_URL: postgresql+psycopg://campus@postgres:5432/campus_test
+    CAMPUS_TEST_REDIS_URL: redis://redis:6379/0
+    CAMPUS_TEST_QDRANT_URL: http://qdrant:6333
+    QDRANT__TELEMETRY_DISABLED: "true"
+  script:
+    - export CAMPUS_JWT_SECRET="$(python -c 'from secrets import token_urlsafe; print(token_urlsafe(48))')"
+    - uv run --locked pytest -m "integration and not real_model"
+
+dependency-security:
+  stage: security
+  script:
+    - 'echo "Tracked exception PYSEC-2026-2447 applies to unused Ragas diskcache storage. See docs/architecture/security.md."'
+    - uv run --locked pip-audit --local --ignore-vuln PYSEC-2026-2447
+
+container-build:
+  stage: container
+  image: docker:28-cli
+  services: [docker:28-dind]
+  before_script: []
+  variables:
+    DOCKER_HOST: tcp://docker:2375
+    DOCKER_TLS_CERTDIR: ""
+    FF_NETWORK_PER_BUILD: "true"
+  script: ["docker build --tag campus-copilot:ci ."]
+
+real-model-regression:
+  stage: ai
+  rules:
+    - when: manual
+  tags: [campus-local-models]
+  variables:
+    CAMPUS_RUN_REAL_MODELS: "1"
+    HF_HUB_OFFLINE: "1"
+  script:
+    - uv run --locked pytest -m real_model
+    - uv run --locked campus evaluate --profile smoke --ragas --output .local/evaluation/ci-smoke.json
